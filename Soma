@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>私のWebサイト</title>
+  <style>
+    body {
+      background-color: #222;
+      color: white;
+      font-family: sans-serif;
+      text-align: center;
+    }
+    h1 {
+      color: #f39c12;
+    }
+  </style>
+</head>
+<body>
+  <h1>こんにちは！</h1>
+  <p>これは最初のWebページです。</p>
+  <button onclick="alert('クリックありがとう！')">クリックしてね</button>
+</body>
+</html>
